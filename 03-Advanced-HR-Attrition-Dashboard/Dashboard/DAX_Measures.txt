@@ -1,0 +1,12 @@
+Create each with Home > New measure. Table name: hr_cleaned
+
+Employees = COUNTROWS(hr_cleaned)
+Employees Left = SUM(hr_cleaned[AttritionFlag])
+Active Employees = [Employees] - [Employees Left]
+Attrition Rate = DIVIDE([Employees Left], [Employees])
+Avg Monthly Income = AVERAGE(hr_cleaned[MonthlyIncome])
+Avg Tenure = AVERAGE(hr_cleaned[YearsAtCompany])
+Company Attrition Rate = CALCULATE([Attrition Rate], REMOVEFILTERS(hr_cleaned))
+Gap vs Company = [Attrition Rate] - [Company Attrition Rate]
+Overtime Share = DIVIDE(CALCULATE([Employees], hr_cleaned[OverTime] = "Yes"), [Employees])
+Bar Colour = IF([Attrition Rate] > [Company Attrition Rate], "#C8503C", "#8FA6BF")
