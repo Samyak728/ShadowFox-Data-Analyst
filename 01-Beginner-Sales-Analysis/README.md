@@ -28,4 +28,4 @@ Sales, Profit, Profit Margin, Orders, Average Order Value, Units Sold, Returned 
 ## Files
 - Dataset/sample_-_superstore.xls: raw data
 - Dashboard/Superstore_Sales_Dashboard.xlsx: dashboard, analysis, insights and cleaned data
-- Dashboard/dashboard.jpeg:dashboard screenshot
+- Dashboard/Dashboard.jpeg:dashboard screenshot
