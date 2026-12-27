@@ -8,7 +8,7 @@
 ## 2. Measures
 Add the measures in `DAX_Measures.txt`. Format the rate, gap and share measures as percentage, 1 decimal.
 
-## 3. Page 1: Executive Overview (compare with layout_preview.png)
+## 3. Page 1: Executive Overview 
 | Area | Visual | Fields |
 |---|---|---|
 | Top row | 5 cards | Employees, Employees Left, Attrition Rate, Avg Monthly Income, Avg Tenure |
